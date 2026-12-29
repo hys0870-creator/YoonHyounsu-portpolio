@@ -81,7 +81,7 @@
 | | |
 | :-- | :-- |
 | **영어** | TOEIC Speaking **AL** (160점) |
-| **AI 활용** | Claude · Claude Code로 업무 자동화 에이전트 제작 |
+| **활용 가능 툴** | **AI** &nbsp;Claude · Claude Code · Claude in Chrome · ChatGPT · Gemini · Perplexity · Aside · GitHub Copilot · 나노바나나 · Higgsfield <br> **OA** &nbsp;Excel · PowerPoint · Word · 한글(HWP) <br> **디자인·기획** &nbsp;Canva · Figma · 미리캔버스 · Manyfast <br> **협업** &nbsp;Notion · Slack · Fireflies · Git · GitHub <br> **기타** &nbsp;Supabase · VS Code · Microsoft Clarity |
 | **학력** | 충북대학교 독일언어문화학과 졸업 (복수전공 국제경영학) |
 | **자격** | 유통관리사 2급 · GAC (GA4) |
 
